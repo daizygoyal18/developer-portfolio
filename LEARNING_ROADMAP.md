@@ -42,7 +42,7 @@
 ## Semester-Wise Roadmap
 
 ### Semester 1 (Current) — Foundations
-- **Course Focus:** `CSE103 — Computer Fundamentals & Career Pathways` along with foundational programming and engineering subjects
+- **University Subjects (KRMU):** `CSE103 — Computer Science Fundamentals & Career Pathways`, `Programming for Problem Solving Using Python`, `Fundamentals of Web Development`, `Computational / Engineering Mathematics`, `Engineering Physics`, `Design Thinking & Prototyping / Maker Lab`
 - **Core Skills:** Python basics, macOS/Linux terminal, Git/GitHub workflows, binary number systems, HTML/CSS/JS basics
 - **Projects:** `cse103-lab-LAB3`, `DeveloperPortfolio` (Capstone + GitHub Pages), `developer-portfolio` index, `daizygoyal18` Profile README
 - **Certifications (Planned):** HackerRank Python (Basic) — attempt before Semester 2 begins; **GitHub Foundations** (preparing toward end of Semester 2)
@@ -50,6 +50,7 @@
 - **Weekly Habit:** 2–3 hours of self-study beyond scheduled lab hours
 
 ### Semester 2 — Core Computer Science
+- **University Subjects (KRMU):** `Engineering Mathematics II`, `Data Structures`, `Object-Oriented Programming (C++ / Java)`, `Computer Fundamentals & Operating Systems Basics`, `Basic Electrical & Electronics Engineering`
 - **Core Skills:** Data Structures (arrays, linked lists, stacks, queues, trees), time complexity
 - **Languages:** Python OOP (classes, inheritance, file I/O), C++ basics
 - **Projects:** DSA Implementation Repository — code at least 5 data structures from scratch with README
@@ -57,6 +58,7 @@
 - **Platforms:** LeetCode Easy (50 problems target), GeeksForGeeks DSA track
 
 ### Semester 3 — Intermediate
+- **University Subjects (KRMU):** `Data Structures and Algorithms`, `Database Management Systems (DBMS)`, `Computer Organization and Architecture`, `Discrete Mathematics`, `Object-Oriented Programming Systems`
 - **Core Skills:** Databases (MySQL, SQL joins, indexes), Web basics (HTML + CSS + JavaScript)
 - **Theory:** DBMS, Computer Networks, Operating Systems concepts (critical foundation for Cybersecurity)
 - **Projects:** Student Record Management System (Python + MySQL)
@@ -64,6 +66,7 @@
 - **Platforms:** HackerRank SQL track, freeCodeCamp Responsive Web Design certification
 
 ### Semester 4 — Intermediate-Advanced
+- **University Subjects (KRMU):** `Operating Systems`, `Computer Networks`, `Software Engineering`, `Design and Analysis of Algorithms (DAA)`
 - **Core Skills:** Web framework (Flask or Django), REST API development, Linux networking & log analysis
 - **Theory:** Design & Analysis of Algorithms, Software Engineering
 - **Projects:** Full-stack mini-project (e.g., Task Manager App with Flask + SQLite) + **Linux Log & Suspicious Activity Monitor** (personal Cybersecurity project)
@@ -71,12 +74,14 @@
 - **Platforms:** LeetCode Medium (30 problems target), HackerRank Problem Solving, TryHackMe Pre-Security rooms
 
 ### Semester 5 — Specialisation (Track C — Cybersecurity)
+- **University Subjects (KRMU):** `Cryptography & Network Security`, `Ethical Hacking`, `Digital Forensics`, `Network Security`, `Cloud Computing`
 - **Track C Core Focus:** Ethical hacking fundamentals, TryHackMe rooms, Wireshark packet analysis, Linux system hardening, OWASP Top 10 web security basics
 - **Projects:** 2 Cybersecurity specialisation projects (e.g., Log Analyzer + Network/Port Scanner & Hardening Checklist) with documentation and demos
 - **Internship:** Target a 2-month summer internship in Cybersecurity / IT Infrastructure / Software Engineering (begin applying in Semester 4)
 - **Certifications (Planned — Track C):** CompTIA Security+ (study & exam prep) / TryHackMe Junior Penetration Tester path
 
 ### Semester 6 — Industry Ready
+- **University Subjects (KRMU):** `Major / Capstone Project`, `MOOCs / NPTEL`, `Industrial Training & Advanced Security Electives`
 - **Capstone:** Major team project (3–4 members) applying secure coding / cybersecurity concepts
 - **Resume:** Updated comprehensive version with 3+ projects, internship experience, and verified certifications
 - **Portfolio:** GitHub (5+ pinned repos) | LinkedIn (300+ connections)
