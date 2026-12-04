@@ -19,7 +19,7 @@
 - **Certificate:** `Pending` | `[Certificate URL if earned]`
 
 ### LeetCode
-- **Profile URL:** `https://leetcode.com/u/[your-username]` *(update after registration)*
+- **Profile URL:** [https://leetcode.com/u/daizygoyal18/](https://leetcode.com/u/daizygoyal18/) *(verified public)*
 - **Target Problems (Easy — Python 3):**
   - `[ ]` #1 Two Sum (Arrays / Hash Map) + Editorial review
   - `[ ]` #9 Palindrome Number (Math) + Editorial review
@@ -28,7 +28,7 @@
 - **Medium Attempted:** `0`
 
 ### freeCodeCamp
-- **Profile URL:** `https://www.freecodecamp.org/[your-username]` *(update after registration)*
+- **Profile URL:** [https://www.freecodecamp.org/daizygoyal18](https://www.freecodecamp.org/daizygoyal18) *(verified public)*
 - **Current Track:** Responsive Web Design
 - **Target Steps:**
   - `[ ]` Learn HTML by Building a Cat Photo App (Steps 1–15)
