@@ -9,7 +9,7 @@
 ## Coding Platform Progress Tracker
 
 ### HackerRank
-- **Profile URL:** `https://www.hackerrank.com/profile/[your-username]` *(update after registration)*
+- **Profile URL:** [https://www.hackerrank.com/profile/daizygoyal18](https://www.hackerrank.com/profile/daizygoyal18) *(account created; set public profile & education)*
 - **Target Problems (Python → Introduction):**
   - `[ ]` Say "Hello, World!" With Python
   - `[ ]` Python If-Else
