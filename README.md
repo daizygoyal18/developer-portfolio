@@ -54,7 +54,7 @@ Git / GitHub  [█████░░░░░] 50%
 See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my semester-wise plan:
 - **Semester 1 (Current):** CLI fundamentals, binary conversions, Bash scripting, Git/GitHub, REST APIs, and introductory web basics.
 - **Semester 2 (Planned):** Data Structures & Algorithms, Databases (SQL), Web basics, and **GitHub Foundations** certification *(Planned)*.
-- **Semester 3 Onwards (Future Specialisation):** `[Chosen Specialisation Track — to be confirmed later]`
+- **Semester 3 Onwards (Future Specialisation):** **Track C — Cybersecurity** (Ethical Hacking, Networking & Linux)
 
 ---
 
